@@ -361,8 +361,8 @@ Congratulations to successfully getting your masternode up and running!
 
 Below are a few guides to improving the stability and performance of the masternode VPS
 
-* [Setting up a firewall to protect the masternode](https://github.com/muecoin/Guides/blob/master/ufw-firewall.md) - Install and configure to run the UFW firewall on the VPS. This is critical to protecting the masternode against remote attacks.
+* [Setting up a firewall to protect the masternode](https://github.com/muecoin/Guides/wiki/Setting-up-a-firewall-for-Ubuntu-server) - Install and configure to run the UFW firewall on the VPS. This is critical to protecting the masternode against remote attacks.
 
-* [Monit - a monitoring service to prevent downtime!](https://github.com/muecoin/Guides/blob/master/monit.md) - Install and configure Monit, a monitoring service to keep your masternode up and running.
+* [Monit - a monitoring service to prevent downtime!](https://github.com/muecoin/Guides/wiki/Installing-the-monit-service) - Install and configure Monit, a monitoring service to keep your masternode up and running.
 
-* [Hardening of your VPS](https://github.com/muecoin/Guides/blob/master/hardening_vps.md) - Increase the security of your VPS. Prevent remote root access, block persistent intrusion attempts, and keep your masternode server secure.
+* [Hardening of your VPS](https://github.com/muecoin/Guides/wiki/Security-and-hardening-of-your-VPS) - Increase the security of your VPS. Prevent remote root access, block persistent intrusion attempts, and keep your masternode server secure.
